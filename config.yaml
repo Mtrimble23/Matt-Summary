@@ -1,0 +1,201 @@
+# Meeting Summary + Tasks System Configuration
+
+# Input/Output
+input:
+  format: "jsonl"  # jsonl or json
+  
+output:
+  format: "json"
+  include_debug: true
+  markdown_output: true
+
+# Preprocessing
+preprocessing:
+  normalize_whitespace: true
+  remove_fillers: false  # Optional: remove "um", "uh", etc.
+  fix_punctuation: false  # Optional: use heuristics or model
+  standardize_speakers: true
+
+# Chunking (Linear Concept Segmentation)
+chunking:
+  node_type: "utterance"  # "utterance" or "edu" - determines graph node granularity
+  chunk_max_tokens: 2000
+  chunk_min_utterances: 4
+  drift_similarity_threshold: 0.75  # Tune: 0.70-0.82
+  smoothing_n: 2  # Consecutive utterances below threshold before split
+  pause_threshold_seconds: 10.0  # Split on long pauses (if timestamps available)
+  boundary_cues:
+    - "next topic"
+    - "moving on"
+    - "ok so"
+    - "alright"
+    - "agenda"
+    - "let's talk about"
+    - "switching to"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"  # Fast, good balance
+
+# EDU Segmentation
+edu:
+  method: "heuristic"  # "heuristic" or "model" (when trained)
+  model_path: null  # Path to trained EDU segmenter
+  min_edu_tokens: 3
+  conjunctions: ["and", "but", "or", "so", "because", "although", "while", "if", "when"]
+  subordinators: ["that", "which", "who", "where", "since", "until", "unless"]
+
+# Encoding
+encoding:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  embedding_dim: 384  # Depends on model
+  metadata_features:
+    - "speaker_id"
+    - "position_in_chunk"
+    - "utterance_length"
+    - "has_modal_verbs"
+    - "has_commitment"
+    - "has_request"
+    - "has_deadline"
+  modal_verbs: ["should", "would", "could", "must", "need to", "have to", "will", "can"]
+  commitment_patterns: ["I will", "I'll", "we will", "we'll", "I can", "let me"]
+  request_patterns: ["can you", "could you", "would you", "please", "need you to"]
+  deadline_patterns: ["by", "before", "until", "deadline", "due", "end of", "EOD", "EOW"]
+
+# Coreference
+coreference:
+  enabled: true
+  method: "heuristic"  # "heuristic" or "neuralcoref" or "fastcoref"
+  chunk_scope: true  # Run coref per chunk (cheaper) vs full document
+  model_name: null  # e.g., "biu-nlp/lingmess-coref" if using model
+
+# Graph Construction
+graph:
+  add_adjacency_edges: true
+  add_speaker_edges: true
+  add_semantic_edges: true
+  semantic_top_k: 5  # Connect to K most similar nodes
+  semantic_threshold: 0.65  # Minimum similarity for edge
+  add_coref_edges: true
+  edge_weights: true  # Use similarity as edge weight
+
+# GNN Model
+gnn:
+  enabled: true  # If false, use heuristic fallback
+  model_path: null  # Path to trained GNN checkpoint
+  architecture: "gat"  # "gcn", "gat", "rgcn"
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.1
+  num_heads: 4  # For GAT
+  salience_threshold: 0.5  # Nodes above this are salient
+  action_threshold: 0.45  # Nodes above this likely contain actions (lowered temporarily for undertrained model)
+  
+  # Heuristic fallback (when model not available)
+  heuristic_salience:
+    boost_questions: 0.2
+    boost_decisions: 0.3
+    boost_speaker_diversity: 0.1
+  heuristic_action:
+    commitment_weight: 0.8
+    request_weight: 0.7
+    deadline_weight: 0.9
+
+# Summarization
+summarization:
+  summarizer_type: "transformers"  # "transformers" or "openai" or "local"
+  model_name: "facebook/bart-large-cnn"  # or "gpt-3.5-turbo"
+  max_length: 150
+  min_length: 30
+  extract_top_p: 0.3  # Top 30% of salient nodes for extractive step
+  extract_max_tokens: 800  # Max tokens for extractive content per chunk
+
+# Action Extraction
+action_extraction:
+  method: "hybrid"  # "rules", "llm", or "hybrid"
+  llm_model: null  # e.g., "gpt-3.5-turbo" if using LLM
+  confidence_threshold: 0.5
+  extract_owner: true
+  extract_due_date: true
+  use_coref_for_resolution: true
+  context_window: 2  # Adjacent nodes for context
+
+# Task Schema
+task:
+  fields:
+    - "task_id"
+    - "task_text_canonical"
+    - "owner"
+    - "due_date"
+    - "status"
+    - "dependencies"
+    - "source"
+    - "confidence"
+
+# Consolidation
+consolidation:
+  dedupe_method: "embedding"  # "exact", "embedding", or "both"
+  similarity_threshold: 0.85  # Tasks above this are duplicates
+  normalize_text: true
+  merge_strategy: "most_specific"  # "most_specific", "latest", or "highest_confidence"
+
+# Budget Gates
+budget:
+  summary_target_tokens: 500
+  summary_batch_limit_tokens: 1500  # For hierarchical reduction
+  task_target_k: 10  # Top K tasks
+  task_target_tokens: 300  # Alternative task budget
+  task_ranking_weights:
+    confidence: 0.25
+    action_score: 0.20
+    has_owner: 0.20
+    has_deadline: 0.20
+    repetition_count: 0.15
+
+# Hierarchical Summarizer
+hierarchical:
+  include_sections:
+    decisions: true
+    action_items_overview: true
+    open_questions: true
+  batch_size: 3  # Group N chunk summaries per reduction
+  max_iterations: 5
+
+# Training
+training:
+  seed: 42
+  datasets:
+    - "ami"  # AMI Meeting Corpus
+    - "icsi"  # ICSI Meeting Corpus
+    # - "qmsum"  # Optional
+  salience_label_method: "rouge_alignment"  # Align utterances to reference summaries
+  salience_top_p: 0.2  # Top 20% ROUGE matches are positive
+  action_label_method: "weak_supervision"  # Use patterns + optional manual annotations
+  
+  gnn:
+    batch_size: 16
+    learning_rate: 0.001
+    epochs: 50
+    early_stopping_patience: 5
+    optimizer: "adam"
+    loss_salience: "bce"
+    loss_action: "bce"
+    loss_weights:
+      salience: 1.0
+      action: 1.0
+
+# Evaluation
+evaluation:
+  summary_metrics:
+    - "rouge-1"
+    - "rouge-2"
+    - "rouge-l"
+    - "bertscore"
+  task_metrics:
+    - "precision"
+    - "recall"
+    - "f1"
+    - "slot_accuracy"
+  
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_file: "pipeline.log"
+  log_boundaries: true  # Log chunk and EDU boundaries for debugging

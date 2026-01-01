@@ -1,0 +1,668 @@
+INFO:__main__:Using device: cpu
+INFO:__main__:Loading synthetic training data...
+INFO:__main__:Loading synthetic dev data...
+INFO:__main__:Loaded 40 training meetings, 5 dev meetings
+INFO:__main__:Processing meetings to graphs...
+Processing training data:   0%|          | 0/40 [00:00<?, ?it/s]INFO:preprocess:Preprocessing transcript synth_0025 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0025 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:   2%|▎         | 1/40 [00:01<01:06,  1.70s/it]INFO:preprocess:Preprocessing transcript synth_0023 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0023 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:   5%|▌         | 2/40 [00:03<00:57,  1.50s/it]INFO:preprocess:Preprocessing transcript synth_0019 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0019 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:   8%|▊         | 3/40 [00:04<00:52,  1.42s/it]INFO:preprocess:Preprocessing transcript synth_0011 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0011 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  10%|█         | 4/40 [00:05<00:47,  1.33s/it]INFO:preprocess:Preprocessing transcript synth_0004 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0004 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  12%|█▎        | 5/40 [00:06<00:46,  1.34s/it]INFO:preprocess:Preprocessing transcript synth_0045 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0045 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  15%|█▌        | 6/40 [00:08<00:47,  1.40s/it]INFO:preprocess:Preprocessing transcript synth_0026 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0026 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  18%|█▊        | 7/40 [00:09<00:43,  1.32s/it]INFO:preprocess:Preprocessing transcript synth_0009 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0009 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  20%|██        | 8/40 [00:10<00:40,  1.25s/it]INFO:preprocess:Preprocessing transcript synth_0029 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0029 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  22%|██▎       | 9/40 [00:11<00:38,  1.23s/it]INFO:preprocess:Preprocessing transcript synth_0016 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0016 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  25%|██▌       | 10/40 [00:13<00:36,  1.21s/it]INFO:preprocess:Preprocessing transcript synth_0031 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0031 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  28%|██▊       | 11/40 [00:14<00:35,  1.22s/it]INFO:preprocess:Preprocessing transcript synth_0021 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0021 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  30%|███       | 12/40 [00:15<00:34,  1.22s/it]INFO:preprocess:Preprocessing transcript synth_0012 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0012 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  32%|███▎      | 13/40 [00:16<00:33,  1.25s/it]INFO:preprocess:Preprocessing transcript synth_0003 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0003 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  35%|███▌      | 14/40 [00:18<00:32,  1.24s/it]INFO:preprocess:Preprocessing transcript synth_0039 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0039 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  38%|███▊      | 15/40 [00:19<00:30,  1.24s/it]INFO:preprocess:Preprocessing transcript synth_0038 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0038 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  40%|████      | 16/40 [00:20<00:29,  1.22s/it]INFO:preprocess:Preprocessing transcript synth_0010 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0010 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  42%|████▎     | 17/40 [00:21<00:28,  1.23s/it]INFO:preprocess:Preprocessing transcript synth_0024 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0024 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  45%|████▌     | 18/40 [00:22<00:27,  1.24s/it]INFO:preprocess:Preprocessing transcript synth_0035 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0035 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  48%|████▊     | 19/40 [00:24<00:25,  1.20s/it]INFO:preprocess:Preprocessing transcript synth_0000 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0000 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  50%|█████     | 20/40 [00:25<00:23,  1.19s/it]INFO:preprocess:Preprocessing transcript synth_0043 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0043 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  52%|█████▎    | 21/40 [00:26<00:23,  1.23s/it]INFO:preprocess:Preprocessing transcript synth_0018 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0018 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  55%|█████▌    | 22/40 [00:28<00:23,  1.28s/it]INFO:preprocess:Preprocessing transcript synth_0033 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0033 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  57%|█████▊    | 23/40 [00:29<00:21,  1.28s/it]INFO:preprocess:Preprocessing transcript synth_0048 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0048 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  60%|██████    | 24/40 [00:30<00:20,  1.31s/it]INFO:preprocess:Preprocessing transcript synth_0041 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0041 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  62%|██████▎   | 25/40 [00:31<00:19,  1.31s/it]INFO:preprocess:Preprocessing transcript synth_0030 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0030 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  65%|██████▌   | 26/40 [00:33<00:18,  1.31s/it]INFO:preprocess:Preprocessing transcript synth_0028 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0028 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  68%|██████▊   | 27/40 [00:34<00:17,  1.32s/it]INFO:preprocess:Preprocessing transcript synth_0020 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0020 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  70%|███████   | 28/40 [00:36<00:16,  1.38s/it]INFO:preprocess:Preprocessing transcript synth_0022 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0022 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  72%|███████▎  | 29/40 [00:37<00:15,  1.38s/it]INFO:preprocess:Preprocessing transcript synth_0042 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0042 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  75%|███████▌  | 30/40 [00:38<00:13,  1.36s/it]INFO:preprocess:Preprocessing transcript synth_0046 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0046 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  78%|███████▊  | 31/40 [00:40<00:11,  1.33s/it]INFO:preprocess:Preprocessing transcript synth_0036 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0036 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  80%|████████  | 32/40 [00:41<00:10,  1.37s/it]INFO:preprocess:Preprocessing transcript synth_0032 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0032 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  82%|████████▎ | 33/40 [00:42<00:09,  1.34s/it]INFO:preprocess:Preprocessing transcript synth_0044 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0044 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  85%|████████▌ | 34/40 [00:43<00:07,  1.27s/it]INFO:preprocess:Preprocessing transcript synth_0013 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0013 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing training data:  88%|████████▊ | 35/40 [00:45<00:06,  1.24s/it]INFO:preprocess:Preprocessing transcript synth_0049 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0049 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  90%|█████████ | 36/40 [00:46<00:04,  1.25s/it]INFO:preprocess:Preprocessing transcript synth_0047 with 12 utterances
+INFO:preprocess:Preprocessing complete. 12 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0047 with 12 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 12 total nodes
+INFO:coref:Resolved coreferences: 2 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 12 total nodes, 19 total edges
+Processing training data:  92%|█████████▎| 37/40 [00:47<00:03,  1.31s/it]INFO:preprocess:Preprocessing transcript synth_0002 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0002 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data:  95%|█████████▌| 38/40 [00:49<00:02,  1.32s/it]INFO:preprocess:Preprocessing transcript synth_0027 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0027 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:  98%|█████████▊| 39/40 [00:50<00:01,  1.34s/it]INFO:preprocess:Preprocessing transcript synth_0037 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0037 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing training data: 100%|██████████| 40/40 [00:52<00:00,  1.37s/it]Processing training data: 100%|██████████| 40/40 [00:52<00:00,  1.30s/it]
+Processing dev data:   0%|          | 0/5 [00:00<?, ?it/s]INFO:preprocess:Preprocessing transcript synth_0005 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0005 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing dev data:  20%|██        | 1/5 [00:01<00:05,  1.34s/it]INFO:preprocess:Preprocessing transcript synth_0034 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0034 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing dev data:  40%|████      | 2/5 [00:02<00:03,  1.30s/it]INFO:preprocess:Preprocessing transcript synth_0006 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0006 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing dev data:  60%|██████    | 3/5 [00:03<00:02,  1.30s/it]INFO:preprocess:Preprocessing transcript synth_0008 with 11 utterances
+INFO:preprocess:Preprocessing complete. 11 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0008 with 11 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 3 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 3 chunks into 11 total nodes
+INFO:coref:Resolved coreferences: 4 clusters across 3 chunks
+INFO:graph_build:Built 3 graphs: 11 total nodes, 17 total edges
+Processing dev data:  80%|████████  | 4/5 [00:05<00:01,  1.38s/it]INFO:preprocess:Preprocessing transcript synth_0014 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0014 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 15 total edges
+Processing dev data: 100%|██████████| 5/5 [00:06<00:00,  1.36s/it]Processing dev data: 100%|██████████| 5/5 [00:06<00:00,  1.35s/it]
+INFO:__main__:Prepared 103 training graphs, 14 dev graphs
+INFO:__main__:Starting training...
+INFO:__main__:Epoch 1/30 | Train Loss: 1.6462 | Dev Loss: 1.5935 | Dev Sal F1: 0.457 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 2/30 | Train Loss: 1.4010 | Dev Loss: 1.5843 | Dev Sal F1: 0.457 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 3/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.478 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 4/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.485 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 5/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.462 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 6/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.469 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 7/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.484 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 8/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.484 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 9/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.441 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 10/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.456 | Dev Act F1: 0.000
+INFO:__main__:✓ Saved best model
+INFO:__main__:Epoch 11/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.456 | Dev Act F1: 0.000
+INFO:__main__:Epoch 12/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.456 | Dev Act F1: 0.000
+INFO:__main__:Epoch 13/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.510 | Dev Act F1: 0.000
+INFO:__main__:Epoch 14/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.520 | Dev Act F1: 0.000
+INFO:__main__:Epoch 15/30 | Train Loss: 1.3998 | Dev Loss: 1.5843 | Dev Sal F1: 0.520 | Dev Act F1: 0.000
+INFO:__main__:Early stopping after 15 epochs
+INFO:__main__:Training complete!
+INFO:__main__:Best dev loss: 1.5843
+INFO:__main__:Checkpoints saved to: checkpoints/gnn

@@ -1,0 +1,308 @@
+{
+  "meeting_id": "team_standup_2024_001",
+  "final_summary": "Section 1:\nGreat work Bob. Are there any blockers?\n\nSection 2:\nOkay, Charlie, what about you?\n\nSection 3:\nBased on our progress, I think we can deploy to staging by Friday. Does that work for everyone?\n\nSection 4:\nOne more thing - can someone prepare the deployment documentation?\n\nSection 5:\nAll good here.",
+  "structured_tasks": [
+    {
+      "task_id": "chunk_000_task_000",
+      "task_text": "Morning! I'll start. Yesterday I finished the API integration for the payment module.",
+      "owner": "Speaker_2",
+      "due_date": "by end of",
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_000",
+        "node_ids": [
+          "chunk_000_u002"
+        ],
+        "utt_ids": [
+          "u002"
+        ],
+        "speaker": "Speaker_2"
+      }
+    },
+    {
+      "task_id": "chunk_000_task_001",
+      "task_text": "Today I will work on writing unit tests for it, and I should have that done by end of day.",
+      "owner": "Speaker_2",
+      "due_date": "by end of",
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_000",
+        "node_ids": [
+          "chunk_000_u003"
+        ],
+        "utt_ids": [
+          "u003"
+        ],
+        "speaker": "Speaker_2"
+      }
+    },
+    {
+      "task_id": "chunk_001_task_000",
+      "task_text": "I can review it. Just tag me when it's ready.",
+      "owner": "Speaker_3",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_001",
+        "node_ids": [
+          "chunk_001_u006"
+        ],
+        "utt_ids": [
+          "u006"
+        ],
+        "speaker": "Speaker_3"
+      }
+    },
+    {
+      "task_id": "chunk_001_task_001",
+      "task_text": "Perfect, I'll do that. Thanks Charlie.",
+      "owner": "Speaker_2",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_001",
+        "node_ids": [
+          "chunk_001_u007"
+        ],
+        "utt_ids": [
+          "u007"
+        ],
+        "speaker": "Speaker_2"
+      }
+    },
+    {
+      "task_id": "chunk_001_task_002",
+      "task_text": "Today I need to finish debugging those scripts, and then I'll coordinate with Bob on the integration.",
+      "owner": "Speaker_3",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_001",
+        "node_ids": [
+          "chunk_001_u010"
+        ],
+        "utt_ids": [
+          "u010"
+        ],
+        "speaker": "Speaker_3"
+      }
+    },
+    {
+      "task_id": "chunk_002_task_000",
+      "task_text": "Sounds good. Let me know if you need help with the migration issues.",
+      "owner": "Speaker_1",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_002",
+        "node_ids": [
+          "chunk_002_u011"
+        ],
+        "utt_ids": [
+          "u011"
+        ],
+        "speaker": "Speaker_1"
+      }
+    },
+    {
+      "task_id": "chunk_002_task_001",
+      "task_text": "Friday works for me. I'll make sure my tests are complete before then.",
+      "owner": "Speaker_2",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_002",
+        "node_ids": [
+          "chunk_002_u015"
+        ],
+        "utt_ids": [
+          "u015"
+        ],
+        "speaker": "Speaker_2"
+      }
+    },
+    {
+      "task_id": "chunk_003_task_000",
+      "task_text": "Excellent. Let's make that our target. I will send out a reminder on Wednesday.",
+      "owner": "Speaker_1",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_003",
+        "node_ids": [
+          "chunk_003_u017"
+        ],
+        "utt_ids": [
+          "u017"
+        ],
+        "speaker": "Speaker_1"
+      }
+    },
+    {
+      "task_id": "chunk_003_task_001",
+      "task_text": "I can do that. I'll draft it and share it by Thursday morning.",
+      "owner": "Speaker_2",
+      "due_date": null,
+      "status": "confirmed",
+      "confidence": 1.0,
+      "source": {
+        "chunk_id": "chunk_003",
+        "node_ids": [
+          "chunk_003_u019"
+        ],
+        "utt_ids": [
+          "u019"
+        ],
+        "speaker": "Speaker_2"
+      }
+    }
+  ],
+  "decisions": null,
+  "open_questions": [
+    "Great work Bob. Are there any blockers?"
+  ],
+  "debug": {
+    "preprocessed_utterances": 23,
+    "num_chunks": 5,
+    "chunks": [
+      {
+        "chunk_id": "chunk_000",
+        "num_utterances": 5,
+        "start_time": 0.0,
+        "end_time": 24.8
+      },
+      {
+        "chunk_id": "chunk_001",
+        "num_utterances": 5,
+        "start_time": 25.0,
+        "end_time": 48.0
+      },
+      {
+        "chunk_id": "chunk_002",
+        "num_utterances": 5,
+        "start_time": 48.3,
+        "end_time": 76.8
+      },
+      {
+        "chunk_id": "chunk_003",
+        "num_utterances": 5,
+        "start_time": 77.0,
+        "end_time": 102.0
+      },
+      {
+        "chunk_id": "chunk_004",
+        "num_utterances": 3,
+        "start_time": 102.2,
+        "end_time": 108.5
+      }
+    ],
+    "num_edus": 36,
+    "num_nodes": 23,
+    "num_coref_clusters": 7,
+    "graphs": [
+      {
+        "chunk_id": "chunk_000",
+        "num_nodes": 5,
+        "num_edges": 9,
+        "edge_types": {
+          "adjacency": 4,
+          "speaker": 4,
+          "coref": 1
+        }
+      },
+      {
+        "chunk_id": "chunk_001",
+        "num_nodes": 5,
+        "num_edges": 9,
+        "edge_types": {
+          "adjacency": 4,
+          "speaker": 3,
+          "coref": 2
+        }
+      },
+      {
+        "chunk_id": "chunk_002",
+        "num_nodes": 5,
+        "num_edges": 9,
+        "edge_types": {
+          "adjacency": 4,
+          "speaker": 3,
+          "coref": 2
+        }
+      },
+      {
+        "chunk_id": "chunk_003",
+        "num_nodes": 5,
+        "num_edges": 11,
+        "edge_types": {
+          "adjacency": 4,
+          "speaker": 3,
+          "coref": 4
+        }
+      },
+      {
+        "chunk_id": "chunk_004",
+        "num_nodes": 3,
+        "num_edges": 2,
+        "edge_types": {
+          "adjacency": 2
+        }
+      }
+    ],
+    "salience_stats": {
+      "mean": 0.3652173913043478,
+      "std": 0.10047147833296821,
+      "max": 0.6
+    },
+    "action_stats": {
+      "mean": 0.4608695652173913,
+      "std": 0.36563123550658505,
+      "max": 1.0
+    },
+    "chunk_summaries": [
+      {
+        "chunk_id": "chunk_000",
+        "summary_length": 39,
+        "num_key_points": 1,
+        "num_decisions": 0
+      },
+      {
+        "chunk_id": "chunk_001",
+        "summary_length": 30,
+        "num_key_points": 1,
+        "num_decisions": 0
+      },
+      {
+        "chunk_id": "chunk_002",
+        "summary_length": 95,
+        "num_key_points": 1,
+        "num_decisions": 0
+      },
+      {
+        "chunk_id": "chunk_003",
+        "summary_length": 66,
+        "num_key_points": 1,
+        "num_decisions": 0
+      },
+      {
+        "chunk_id": "chunk_004",
+        "summary_length": 14,
+        "num_key_points": 1,
+        "num_decisions": 0
+      }
+    ],
+    "num_raw_tasks": 9,
+    "num_consolidated_tasks": 9,
+    "num_duplicate_groups": 0,
+    "num_final_tasks": 9,
+    "final_summary_length": 53
+  }
+}

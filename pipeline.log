@@ -1,0 +1,45 @@
+2025-12-22 13:16:39,983 - pipeline - INFO - Meeting Pipeline initialized
+2025-12-22 13:16:39,984 - pipeline - INFO - ================================================================================
+2025-12-22 13:16:39,984 - pipeline - INFO - Processing meeting: team_standup_2024_001
+2025-12-22 13:16:39,985 - pipeline - INFO - ================================================================================
+2025-12-22 13:16:39,985 - pipeline - INFO - Step 1: Preprocessing
+2025-12-22 13:16:39,985 - preprocess - INFO - Preprocessing transcript team_standup_2024_001 with 23 utterances
+2025-12-22 13:16:39,985 - preprocess - INFO - Preprocessing complete. 23 utterances cleaned.
+2025-12-22 13:16:39,985 - pipeline - INFO - Step 2: Chunking (Concept Segmentation)
+2025-12-22 13:16:39,985 - chunking - INFO - Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-12-22 13:16:40,014 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-12-22 13:16:40,014 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-22 13:17:34,352 - chunking - INFO - Chunking transcript team_standup_2024_001 with 23 utterances
+2025-12-22 13:17:34,352 - chunking - INFO - Computing utterance embeddings...
+2025-12-22 13:17:35,670 - chunking - INFO - Chunking complete: 5 chunks created
+2025-12-22 13:17:35,670 - pipeline - INFO - Step 3: EDU Segmentation
+2025-12-22 13:17:35,671 - edu - INFO - Segmented 5 chunks into 36 total EDUs
+2025-12-22 13:17:35,671 - pipeline - INFO - Step 4: Node Encoding
+2025-12-22 13:17:35,671 - encoding - INFO - Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+2025-12-22 13:17:35,671 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-12-22 13:17:35,671 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-22 13:17:37,615 - encoding - INFO - Encoded 5 chunks into 23 total nodes
+2025-12-22 13:17:37,615 - pipeline - INFO - Step 5: Coreference Resolution
+2025-12-22 13:17:37,615 - coref - INFO - Resolved coreferences: 7 clusters across 5 chunks
+2025-12-22 13:17:37,615 - pipeline - INFO - Step 6: Graph Construction
+2025-12-22 13:17:37,616 - graph_build - INFO - Built 5 graphs: 23 total nodes, 40 total edges
+2025-12-22 13:17:37,616 - pipeline - INFO - Step 7: GNN Node Classification
+2025-12-22 13:17:37,616 - gnn_model - INFO - Predicted scores for 5 graphs
+2025-12-22 13:17:37,616 - pipeline - INFO - Step 8: Chunk Summarization
+2025-12-22 13:17:37,616 - summarization - INFO - Loading summarization model: facebook/bart-large-cnn
+2025-12-22 13:28:08,089 - summarization - INFO - Summarization model loaded successfully
+2025-12-22 13:28:08,090 - summarization - INFO - Generated summaries for 5 chunks
+2025-12-22 13:28:08,099 - pipeline - INFO - Step 9: Action Extraction
+2025-12-22 13:28:08,099 - action_extract - INFO - Extracted 9 action items from 5 chunks
+2025-12-22 13:28:08,099 - pipeline - INFO - Step 10: Task Consolidation & Deduplication
+2025-12-22 13:28:08,100 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-12-22 13:28:08,100 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-12-22 13:28:09,592 - consolidate - INFO - Consolidating 9 total tasks
+2025-12-22 13:28:09,678 - pipeline - INFO - Step 10b: Summary Consolidation
+2025-12-22 13:28:09,678 - pipeline - INFO - Step 11: Applying Budget Gates
+2025-12-22 13:28:09,678 - pipeline - INFO - Step 12: Hierarchical Summary Reduction
+2025-12-22 13:28:11,030 - pipeline - INFO - Step 13: Building Final Output
+2025-12-22 13:28:11,030 - pipeline - INFO - Pipeline complete: 9 tasks, summary length: 53 words
+2025-12-22 13:28:11,030 - pipeline - INFO - ================================================================================
+2025-12-22 13:28:11,039 - pipeline - INFO - Saved JSON output to output/team_standup_2024_001_output.json
+2025-12-22 13:28:11,039 - pipeline - INFO - Saved Markdown output to output/team_standup_2024_001_output.md

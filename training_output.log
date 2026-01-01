@@ -1,0 +1,30 @@
+INFO:__main__:Using device: cpu
+INFO:__main__:Loading synthetic training data...
+INFO:__main__:Loading synthetic dev data...
+INFO:__main__:Loaded 40 training meetings, 5 dev meetings
+INFO:__main__:Processing meetings to graphs...
+Processing training data:   0%|          | 0/40 [00:00<?, ?it/s]INFO:preprocess:Preprocessing transcript synth_0025 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0025 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:encoding:Encoded 2 chunks into 10 total nodes
+INFO:coref:Resolved coreferences: 3 clusters across 2 chunks
+INFO:graph_build:Built 2 graphs: 10 total nodes, 16 total edges
+Processing training data:   2%|▎         | 1/40 [00:20<13:14, 20.36s/it]INFO:preprocess:Preprocessing transcript synth_0023 with 10 utterances
+INFO:preprocess:Preprocessing complete. 10 utterances cleaned.
+INFO:chunking:Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:chunking:Chunking transcript synth_0023 with 10 utterances
+INFO:chunking:Computing utterance embeddings...
+INFO:chunking:Chunking complete: 2 chunks created
+INFO:encoding:Loading encoding model: sentence-transformers/all-MiniLM-L6-v2
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
